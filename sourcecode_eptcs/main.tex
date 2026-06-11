@@ -1,0 +1,217 @@
+% \documentclass{fcs}
+% \usepackage{bm}
+
+% %definitions
+% \input{head_pc}
+
+
+% %% Volumn number
+% \volumn{ }
+% %% DOI
+% \doi{ }
+% %% Types of papers, can be
+% %%   RESEARCH~ARTICLE
+% %%   REVIEW~ARTICLE
+% %%   EDITORIALS
+% \articletype{RESEARCH~ARTICLE}
+% %% Copyright notice
+% %\copynote{{\copyright} Higher Education Press and Springer-Verlag Berlin Heidelberg 2012}
+% \copynote{}
+% %% Time of receive and acceptance
+% %\ratime{Received month dd, yyyy; accepted month dd, yyyy}
+% \ratime{The author is supported by NSF of China (61872142, 62072299) and partially by the project ANR 12IS02001 PACE.}
+% %% Email address of the corresponding author
+% \email{\xff ~~ xuxian@ecust.edu.cn}
+% %% Title
+% \title{On Bisimulation in Absence of Restriction}
+% %% Authors
+% \author{Xian Xu \xff $^{1}$}
+% %% Addresses of authors
+% \address{{1\quad East China University of Science and Technology, Shanghai 200030, China}%\\
+% %{2\quad Acadcmic Journal Division, Beijing 100029, China}
+% }
+
+% %% Running head
+% %\markboth{Front. Comput. Sci.}{Firstname LASTNAME: please insert running head here}
+% \markboth{}{}
+
+%\documentclass[submission,copyright,creativecommons]{eptcs}
+\documentclass[submission]{eptcs}
+%\documentclass[adraft]{eptcs}
+%\documentclass[preliminary]{eptcs}
+\providecommand{\event}{} % Name of the event you are submitting to
+%\usepackage{breakurl}             % Not needed if you use pdflatex only.
+
+%definitions
+\input{head_pc}
+\RequirePackage[normalem]{ulem}
+\RequirePackage{color}\definecolor{RED}{rgb}{1,0,0}\definecolor{BLUE}{rgb}{0,0,1}
+\providecommand{\DIFadd}[1]{{\protect\color{blue}\uwave{#1}}}
+\providecommand{\DIFdel}[1]{{\protect\color{red}\sout{#1}}}
+%DIF SAFE PREAMBLE
+\providecommand{\DIFaddbegin}{}
+\providecommand{\DIFaddend}{}
+\providecommand{\DIFdelbegin}{}
+\providecommand{\DIFdelend}{}
+%DIF FLOATSAFE PREAMBLE
+\providecommand{\DIFaddFL}[1]{\DIFadd{#1}}
+\providecommand{\DIFdelFL}[1]{\DIFdel{#1}}
+\providecommand{\DIFaddbeginFL}{}
+\providecommand{\DIFaddendFL}{}
+\providecommand{\DIFdelbeginFL}{}
+\providecommand{\DIFdelendFL}{}
+
+%
+%\usepackage{etoolbox} %moved to head_pc.tex
+%\newtoggle{appendixing} % whether to include appendices
+%\toggletrue{appendixing}
+%\togglefalse{appendixing}
+%\iftoggle{appendixing}{%
+  % using appendixing
+%}{%
+  % no appendixing
+%}
+
+
+%\title{Interpreting Name-passing with Abstraction-passing}
+%\title{A New Encoding of Name-passing with Process-passing}
+%\title{Parameterizing Higher-order Processes over Names and Processes}
+%\title{Higher-order Processes with Parameterization over Names and Processes}
+%\title{Parameterizing Higher-order Processes on Names and Processes}
+%\title{On Communication Mechanism in the Ambient Calculus}
+%\title{On Communication Mechanism in Ambient Calculi}
+%\title{On Bisimulation in Absence of Restriction}
+\title{On ...}
+\author{Xian Xu
+%\thanks{The paper is an expanded version of the work presented at EXPRESS/SOS 2016, EPTCS 8704: 78-92, 2016. }
+%thanks{This work has been supported by NSF of China (61872142, 62072299, 61772336, 61572318, 61261130589, 61472239) and project ANR 12IS02001 PACE.}
+%\thanks{The author is supported by NSF of China (61872142, 62072299) and partially by the project ANR 12IS02001 PACE.} %<---- temporarily removed 20231003
+\institute{East China University of Science and Technology, Shanghai, China (200237)}
+\email{xuxian@ecust.edu.cn}
+%\and
+%Qiang Yin \quad\qquad Huan Long
+%\institute{Shanghai Jiao Tong University, China}
+%\email{\quad yinqiang.sjtu@gmail.com \quad\qquad longhuan@sjtu.edu.cn}
+}
+%%\def\titlerunning{On the Computation Power of Name Parameterization in Higher-order Processes}
+%\def\titlerunning{Higher-order Processes with Parameterization}
+\def\titlerunning{}
+%%\def\authorrunning{Xian Xu, Qiang Yin \& Huan Long}
+%\def\authorrunning{Xian Xu}
+\def\authorrunning{}
+
+
+\begin{document}
+\maketitle
+%\setcounter{page}{1}
+%\setlength{\baselineskip}{14pt}
+
+%\oo{TODO : make it a journal paper.
+%\begin{itemize}
+%\item[DONE] add all the skipped/brief/missing proofs, e.g., Lemma \ref{l:syn-pro-encoding}, Theorem \ref{factor-bigd-smalld} and its preparing lemmas (see ICE2013 paper \cite{Xu13});
+%\item[DONE] add the detailed discussion for normal characterization for context bisimulation in $\HOPid$ (see ICE 2013 paper \cite{Xu13});
+%\item[DONE] add the discussion of the variant encoding in Section \ref{s:conclusion};
+%\item adjust and improve the whole paper to be consistent (including presentation): 
+%\begin{itemize}
+%\item[DONE] start from Section \ref{s:conclusion}; %, now at Section \ref{smalld-charac}; 
+%\item[DONE] %[\bc{to continue from Section 2}] 
+%then from the beginning, noticing the result on the variant encoding; 
+%\end{itemize}
+%\item[DONE] spell-check and maybe more checks;
+%\item send.
+%\end{itemize}
+%}
+
+%\bc{TODO :\rc{make it a (workshop) paper} (technical stuff nearly ok now); } %\bc{$\checkmark$}}
+%\begin{itemize}
+%\item introduction.  \bc{$\checkmark$}
+%\item definition.  \bc{$\checkmark$}
+%\item conclusion.  \bc{$\checkmark$}
+%\item tidy up (remove the tiny comments by redefining ``$\backslash$tdup").  \bc{$\checkmark$}
+%\item page limit and more readable (\rc{flow})  \,\&\,  remove colors and nts %\bc{$\checkmark$}
+%\item \greycolor{Words: facilitate, demonstrate, be dedicated to, }
+%\end{itemize}
+%\sep
+%\vspace*{-.5cm}
+
+
+
+% \iftoggle{headerOutlineON}{%
+%   % use outline
+% \nts{TODO: move related discussion materials from repo. ``hp\_amb\_int\_trial" to here (done)}\\
+% \nts{AND expand further discussion (done).} \\
+% \nts{AND tidy up to a pper (first-round done).}\\
+% \nts{AND ~ CHECK THRU again \& tidy up toward a formal paper! (done).}\\
+% \nts{AND ~ \rc{$\st{~~~~}$}CLEAN UP  (done).}\\
+% \nts{AND ~ \rc{$\st{~~~~}$}MOVE through AGAIN\& to submit! (done).}\\
+% \nts{AND ~ \rc{$\st{~~~~}$}prepare submitting! (doing).}\\
+% } {%
+%   % no outline
+% }%toggle hiding
+
+
+
+\begin{abstract}
+\noindent\emph{\textbf{Abstract}}~ 
+% We revisit the standard bisimulation equalities in process models free of the restriction operator. 
+% As is well-known, in general the weak bisimilarity is coarser than the strong bisimilarity because it abstracts from internal actions. In absence of restriction, those internal actions become somewhat visible, so one might wonder if the weak bisimilarity is still `weak'. We show that in both CCScore (i.e., Milner's standard CCS without $\tau$-prefix, summation and relabelling) %(process-passing) 
+% and its higher-order variant (named HOCCScore), %first-order (name-passing) 
+% %process models, 
+% the weak bisimilarity indeed remains weak, i.e., still strictly coarser than the strong bisimilarity, even without the restriction operator. These results can be extended to other first-order or higher-order process models. 
+% Essentially, this is  due to the direct or indirect existence of the replication operation, which can keep a process retaining its state (i.e., capacity of interaction). By virtue of these observations, we examine a variant of the weak bisimilarity, called quasi-strong bisimilarity.  This quasi-strong bisimilarity  requires the matching of internal actions to be conducted in the strong manner, as for the strong bisimilarity,  and the matching of visible actions to have no trailing internal actions. We exhibit that in CCScore without the restriction operator, the weak bisimilarity exactly collapses onto this quasi-strong bisimilarity, which is moreover shown to coincide with the branching bisimilarity. 
+% %Moreover
+% These results reveal that in absence of the restriction operation, some ingredient of the weak bisimilarity indeed turns into strong, particularly the matching of internal actions. 
+% %It is however not clear if this is the case for higher-order CCS without the restriction, basically due to the indirect definition of the replication operator, which draws on its power inherently from the machinery of process-passing. 
+
+\vspace*{.1cm}
+\noindent\emph{keywords}: %Strong Bisimulation, Weak Bisimulation, Restriction, Higher-order, First-order, Processes %Parameterization, Encoding, Context bisimulation, Higher-order, First-order, Processes %, Name-passing, Process-passing,
+
+\vspace*{.1cm}
+\noindent\emph{2000 MSC}: 68Q85
+\end{abstract}
+\sepp
+%\Keywords{Strong Bisimulation, Weak Bisimulation, Restriction, Higher-order, First-order, Process Model, Formal Method}
+
+
+%----------------------------------------------------------------------------------------------
+\input{scribble.tex}
+% \input{introduction.tex}
+% \input{part_hoccsm.tex}%\clearpage
+% \input{part_ccsm.tex}%\clearpage
+% %\input{part_pim.tex}\clearpage %this part to be moved, for future work. (renamed to "part_pim_NOTusedNOW.tex")
+% \input{conclusion.tex}
+
+%\input{bisimulation.tex}
+%\input{bisimulation_originalContextVersion.tex}
+%\input{bisimulation_varHOBisi1NotDoneYet.tex}
+%\input{bisimulation_varHOBisi2NotDoneYet.tex}
+%\input{ob_bisimulation.tex}
+%\input{expressiveness.tex}
+% \input{introduction.tex}
+% \input{preliminary.tex}
+% \input{encoding.tex}
+% \input{normal.tex}
+% \input{conclusion.tex}
+%----------------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------------
+%\sepp
+%\noindent\textbf{Acknowledgements}\;\;
+%%This work has been supported by project ANR 12IS02001 PACE and NSF of China (61261130589, 61472239, 61572318). 
+%We are grateful to the referees of EXPRESS/SOS 2016 for their useful comments on this article and related work. We also thank Qiang Yin for the helpful discussion. 
+%%Alan Schmitt
+%\sepp
+
+%-------------------------bibliography------------------------------------------------------------
+%\clearpage
+%\vspace*{-3mm}
+%\nocite{*}
+%\bibliographystyle{eptcs} %together with eptcs cls, this bib style will show doi<<<<<!!!!!
+\bibliographystyle{eptcs}
+\bibliography{process,ambients}
+%-----------------------------------------------------------------------------------------------
+
+%\bibliographystyle{unsrt}
+%\bibliography{oo}
+
+\end{document}

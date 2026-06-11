@@ -1,0 +1,488 @@
+%% !TEX root = ./main.tex
+%
+\section{SCRIBBLE}
+
+
+\rc{NOW scribble here...} \cite{Can11}\cite{CLOS03}\cite{KL14}%\cite{FSUV12}
+
+
+% \begin{enumerate}
+% \item ABOUT the current Universal composability and its application —
+
+% \item A general framework of the proof technique of protocols in UC
+
+% \item Reincarnation of UC in the concurrent model, VPC?
+
+% \item Examples: ZKP, Encryption protocols, Blockchain protocols, etc.
+
+% %\item Proof by: HO bisimulation (reincarnation in the concurrent model), indistinguishability, etc.
+
+% %\item Examples: Hash, UC, etc.
+
+% \end{enumerate}
+
+
+
+
+
+
+\subsection{Try ...}
+
+
+\subsubsection{ test ...}
+
+%\begin{figure}[htbp]
+% \begin{FancyBox}[\linewidth]{Environment Specification}
+% abc \rc{a} $\mathcal{P}$
+
+% \end{FancyBox}
+%\label{fig:env-spec}
+%\end{figure}
+
+%\pcalgostyle{Env}
+
+
+% \xbox{Environment Specification \env}{
+% \rc{\TODO}
+
+% }{Environment Specification \label{fig:env-spec}}
+
+
+%\pcalgostyle{AddHPri}
+
+
+
+
+
+% \subsubsection{Participant}
+
+% \subsubsection{Participant (Dummy)}
+
+% \subsubsection{Adversary}
+
+% \subsubsection{Simulator}
+
+
+
+
+
+
+
+
+
+%---------------------------
+% Local Variables:
+% mode: LaTeX
+% TeX-master: "main.tex"
+% End:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+% Higher-order process models have been extensively studied \lh{in the last \xxr{few} decades} \cite{San92,San94,Tho89,Tho93}. Differring from first-order (name-passing) processes, higher-order processes can transmit a process (e.g., a function) in communication. \zwbck{This mechanism of process-passing provides an alternative way to achieve mobility \cite{San92}, \xxr{in addition to name-passing}. }
+% %Higher-order processes and first-order processes are also known as \zwbck{supermodels} of the function paradigm and object paradigm \cite{milner1990functions}.
+%  In particular, higher-order process models are convenient for modeling functional programming languages \cite{San92,SW01a}.
+% Various higher-order process calculi have been proposed, such as CHOCS \cite{Tho89}, Plain CHOCS \cite{Tho93} and the higher-order $\pi$-calculus \cite{San92}.
+
+
+
+% %Parameterization stems from the \emph{abstraction} construct in the lambda-calculus
+% Parameterization stems from the \emph{abstraction} \zwb{\xxr{construct}} in the lambda-calculus
+% by Church \cite{Bar84}. Parameterized processes are ubiquitous in modern programming languages (e.g., Java, Erlang, Clojure).
+% %Intuitively, it is a construct that maps a variable to an object. The object can be one of the following two types:
+% Intuitively, it is a construct that \zwb{instantiates a variable with} an object\xxr{, which can be a name or a process}. \xxr{Accordingly, there are two kinds of parameterization.}
+% %The object can be \zwb{in} one of the following two types:
+% \begin{itemize}
+% \item
+% %\xxr{A name, e.g., $\lrangle{x}P$ in which the name variable $x$ is a parameterized name that, once instantiated by a concrete name object, can be used by process $P$ in its computation. This is called name-parameterization. 
+% %}
+% %\xxr{A name\zwb{. Then parameterized processes will be presented in the form of $\lrangle{x}P$. Once instantiated by a concrete name object, the name variable $x$} can be used by process $P$ in its \zwbck{computation}. This is called name-parameterization. 
+% %}
+% \xxr{Name-parameterization. For example, $\lrangle{x}P$ is a name-parameterization in which the name variable $x$ is a parameterized name that, once instantiated by a concrete name object, can be used by process $P$ in its computation. 
+% }
+% \item
+% %\xxr{A process \zwb{$X$.}, e.g., $\lrangle{X}P$ in which the process variable $X$ is a parameterized process that, once instantiated by a concrete process object, can be used by $P$ in its concurrent setting. This is called process-parameterization. 
+% % \xxr{A process\zwb{. Then parameterized processes will be presented in the form of $\lrangle{X}P$. Once instantiated by a concrete parameterized process object, the process variable $X$} can be used by $P$ in its \zwbck{concurrent setting}. This is called process-parameterization. 
+% % }
+% \xxr{Process-parameterization. For example, $\lrangle{X}P$ is a process-parameterization in which the process variable $X$ is a parameterized process that, once instantiated by a concrete process object, can be used by $P$ for interaction. 
+% }
+% \end{itemize}
+
+% In higher-order process models, parameterization \lh{is} an effective \lh{method} to increase \lh{expressiveness}. \lh{Earlier works show that} passing parameterized processes (so-called abstraction-passing) is strictly more powerful than ordinary process-passing \cite{LPSS10,Xu12,XYL13}.
+% %\xxr{\sout{In this paper, we deepen the \lh{understanding} of parameterization in higher-order paradigm \lh{by establishing interactive completeness for the considered models}.
+% %}}
+% \xxr{In this paper, we establish the interactive completeness of higher-order process models extended with parameterization, and thus deepen the understanding of parameterization in the higher-order paradigm.}
+
+
+% %It is a frequent and important topic in the field of concurrency to examine whether a process model has computational completeness, i.e., being able to encode Turing-powerful computational models. Such a comparison would usually not only reflect the intrinsic capacity of a process model, but also provide some guide to its use in practice.
+
+% \lh{Interactive completeness for \xxr{process} models is a counterpart of Turing completeness  \xxr{for} traditional computation\xxr{al} models.}
+% %Interactive completeness is a somewhat strengthened concept for computational completeness (or Turing completeness) in the domain of process models.
+% \xxr{As a core of the theory of interaction, interactive completeness} is formulated as the Axiom of Completeness \cite{Fu11a}, which is a generalization of the Church-Turing Thesis.
+% It states that the $\mathbb{C}$ calculus, \lh{a process model equipped with the basic computation\xxr{al} and interactive operators,} 
+% %\sout{(more on this below) is a universal model of interaction that} 
+% should underpin any process model.
+% A process model is \lh{called} \emph{interactively complete} if it can interpret \xxr{the $\mathbb{C}$ calculus}. 
+% \xxr{\zwbck{Indeed}, the well-known name-passing and value-passing process models are interactively complete \cite{Fu11a}. However,} %\lh{\sout{As a counter example,}} 
+% the basic higher-order pi-calculus (notation $\Pi$), which has the basic operations of input, output, parallel composition and restriction, is not interactively complete \cite{Fu11a}.  %with the capability of parameterization.
+% %\sout{Consequently, this accentuates \lh{This means} that higher-order pi-calculus should be enriched with more capability to \lh{reach} interactive completeness.}
+% \xxr{This means that the basic operations of $\Pi$ are not sufficiently expressive with regard to interactive completeness.}
+
+% %\sout{The goal of this paper is to discuss} 
+% %\lh{In this paper we show that the higher-order pi-calculus extended with two different kinds of parameterization are both interactively complete}. % (or abstraction).
+% %\sout{In this paper, we} 
+% \lh{\xxr{In this paper, we show that the two different kinds of parameterization for \zwb{the} higher-order pi-calculus both lead to interactive completeness}.} % (or abstraction).
+% \xxr{Throughout this paper, }\lh{we} use $\Pi^d$ \xxr{ and $\Pi^D$ to denote the higher-order pi-calculus with name-parameterization and process-parameterization respectively. The formal definitions will be given in section \ref{s:definition}}.
+% %and  $\Pi^D$ to denote the higher-order pi-calculus with process-parameterization. 
+
+
+
+% %Roughly, a process model is interactively complete if it can encode an elementary interactive model called $\mathbb{C}$ \cite{Fu11a}, which encapsulates recursive functions (the computable functions).
+
+
+
+
+
+
+% %In higher-order process models, name-parameterization has been shown to be an effective measure to increase the expressiveness, viz., passing parameterized processes (so-called abstraction-passing) is strictly more powerful than ordinary process-passing \cite{LPSS10}\cite{Xu12}\cite{XYL13}. In this paper, we deepen the study of name-parameterization in higher-order paradigm, from two perspectives: computational completeness and comparison with name-passing.
+
+
+% \subsubsection*{Related work and motivation}
+
+% %\XX{Have you used the explanations I wrote previously?}
+
+% \xxr{Expressiveness is an active branch in the study of process calculi as well as other concurrency models. A} considerable number of encodings have been devised in the past few decades; see \cite{GorlaNesman2016} for a good survey. In a nutshell, these encodings break down \zwb{into} two parts. The first part studies the relative expressiveness, \lh{which intends to characterize the mutual expressibility among different process models.}
+% %i.e., the mutual expressibility of process models. 
+% The second part studies the absolute expressiveness, i.e., \xxr{the capacity of encoding Turing complete models}.
+% %powerful (or Turing complete, meaning leveling the computational power of Turing machines). 
+% In contrast to the fruitful results in first-order %(name-passing / reference-passing, value-passing, etc.) 
+% process models \cite{AZ84,Bor98,NP96,Nes00,GSV04,HLS02a,Pal03,MS04, PSVV06,Gor08a, PG2015,Fu11a,Glabeek18,FL09a}, results about higher-order %(process-passing / program-passing) 
+% process models in the same vein %are relatively much fewer 
+% \lh{however are mush \xxr{fewer}} \cite{GPZ09,LPSS08,BGHH08,LPSS10,Xu12}. 
+% \xxr{This \lh{ stems from} %is closely related to 
+% the \zwbck{complication of process-passing} and lack of %useful proof techniques.
+% \lh{well-established \xxr{proof} techniques.} This work focuses on the absolute expressiveness of higher-order processes, and presents several results concerning interactive completeness. We give more motivation about this below. }%...(link to old stuff ...)
+
+
+% \sepp
+
+% %In the field of the expressiveness of higher-order processes, \xxr{few works on computational completeness (i.e., Turing completeness) have been reported}, as opposed to the first-order paradigm \cite{MPW92,FL09a}.
+
+% %\xxr{Computational completeness (i.e., Turing completeness) is an important topic in the field of the expressiveness. As opposed to the first-order paradigm \cite{MPW92,FL09a}, few works on computational completeness for higher-order processes have been reported. \zwbc{Duplicate?}
+% %}
+% \lh{\xxr{Concerning} absolute expressiveness \xxr{of higher-order processes},}
+% \xxr{a notable} work is by Lanese et al. \cite{LPSS10a}, who \zwb{showed} that HOcore, 
+% %a very basic higher-order process calculus with the operators of input, output and
+% a basic higher-order process calculus with the operators of input, output and
+% composition, is Turing complete. This %significant 
+% result reveals that, in contrast to the first-order case, even with the most basic operators and without the restriction operator, higher-order processes have the \zwb{same} computational capacity \zwb{with} Turing machines. \xxr{Technically, the result is established by encoding Minsky machines into HOcore.} %This is sufficient because Minsky machines are equivalent to Turing machines in computational power.} 
+% \xxr{%On the other hand, from the viewpoint of interaction, 
+% From the viewpoint of interaction, however, the encoding does not provide explicit compositionality and is not resistant to interference from the environment. 
+% We explain more about this below in a separate subsection \zwbck{so as to motivate our work.}
+% }
+% % =======
+% % A relatively notable work is by Lanese et al. \cite{LPSS10a}, who show that HOcore, a very basic higher-order process calculus with the operators of input, output and composition, is Turing complete. This significant result reveals that, in contrast to the first-order case, even with the most basic operators and without the restriction operator, higher-order processes have the computational capacity of Turing machines. Technically, the result is established by encoding Minsky machines which are equivalent to Turing machines in computation power. On the other hand, from the viewpoint of interaction, Lanese et al.'s encoding is not so strong in two aspects:
+% % it is not compositional and not resistant to interference from the environment. As overcoming these drawbacks is part of the main motivation of our work, we explain more about this below in a separate subsection.
+% % >>>>>>> edf897b17eb3305f2f8537535bdf335a20f61cfc
+%   %Secondly, the encoding is vulnerable to turbulence from the environment. That is, there are a few free (global) names visible to the observer, in particular the names for emulating the registers in a Minsky machine (e.g., $r_j$ and the alike), that may easily interfere with the computation procedure. This may be largely attributed to the absence of restriction operator as well as the encoding strategy.
+% Another closely related work is by Biernacka et al. \cite{BiernackaBLPPS17}, who \zwb{gave} an encoding from call-by-name $\lambda$-calculus into HOcore. In contrast to \cite{LPSS10a}, this work focuses more on the machine-operating characteristics of computations, but still does not pay much attention to the interactive characteristics such as interaction and compositionality. 
+% %\lh{We intend to build an encoding which is a more robust and compositional interpretation. To
+% %fulfil this goal, one needs to formalize the conception of Turing computability in interactive settings, and the
+% %requirements on proper encoding strategy should be strengthened as well.}
+
+% %To have a robust and compositional interpretation of Turing computability, one needs more requirements on both the encoding strategy and the formulation of Turing computability from the interactive viewpoint in concurrent setting.
+
+% \subsubsection*{More about the encoding in \cite{LPSS10a}}
+% We provide more explanation about the encoding by Lanese et al. \cite{LPSS10a}. %, with more technical details.
+% HOcore is a basic higher-order process calculus. The grammar is given in (\ref{e: grammarHOcore}). %, \xxr{with the operators having their standard meaning}.
+% In the grammar, $0$ is the nil process that can do nothing, $X$ is a process variable, $m(X).E$ and $\overline{m}E'.E$ are respectively input and output prefixes, and $E\para E'$ is the parallel composition. The operators have their standard meaning.
+% \begin{equation}\label{e: grammarHOcore}
+% \hspace*{\fill}
+% E,E' := 0 \;\Big{|}\; X \;\Big{|}\; m(X).E \;\Big{|}\; \overline{m}E'.E \;\Big{|}\; E\para E'
+% \hspace*{\fill}%\nonumber
+% \end{equation}
+
+% A Minsky machine consists of a finite sequence of labelled instructions and two unbounded registers \lh{where
+% natural numbers can be stored}. The instructions can be of two kinds% with different flow-control
+% : $INC(r_j)$ increases register $r_j$ by $1$ and proceeds to the next instruction; $DECJ(r_j, k)$ decreases register $r_j$ by $1$ if $r_j$ is not zero and proceeds to the next instruction, or jump to instruction $k$ if $r_j$ is zero. An instruction is usually denoted by $(i: I_i)$ in which $i$ is the label of the instruction $I_i$. A configuration of a Minsky machine is a tuple $(k, m_0, m_1)$, in which $k$ is the label of the current instruction and $m_0, m_1$ are values of the two registers. The initial configuration \lh{is $(1,0,0)$}. %sets both registers to 0 and the current instruction to the first instruction. 
+% A Minsky machine stops whenever the current instruction \lh{label refers to an invalid instruction.}%is set to a non-existent instruction.
+
+% Let $M$ be a Minsky machine with registers $r_0$, $r_1$ and instructions $(1:I_1),\ldots,(n:I_n)$. 
+% The encoding of a Minsky machine into HOcore is denoted \zwbck{as $\encoding{\,}{}{}$}.
+% A configuration $(i, m_0, m_1)$ of $M$ \lh{would be encoded as follows:}%is encoded by a number of component processes, as shown in (\ref{e: encode1}).
+% \begin{equation}\label{e: encode1}
+% \hspace*{\fill}
+% \overline{p_i} ~\Big{|}~ \encoding{r_0 = m_0}{}{} ~\Big{|}~ \encoding{r_1 = m_1}{}{} ~\Big{|}~ \encoding{1: I_1}{}{}  ~\Big{|}~ \ldots  ~\Big{|}~ \encoding{n: I_n}{}{}
+% \hspace*{\fill}
+% \end{equation}
+% \xxr{The component $\overline{p_i}$ %, in which $p_i$ is a fresh name, 
+% indicates that the instruction {to be executed immediately} is $I_i$. 
+% $\encoding{r_j = m_j}{}{} $ is the encoding of register $r_j$ with value $m_j$.} 
+% $\encoding{i: I_i}{}{}$ is the encoding of instruction $I_i$ that takes the form $!p_i.E$, \xxr{in which $E$ is responsible for the flow-control of the next 
+% %instructions, and $!$ denotes the replication operator that can be derived in HOcore}. 
+% \zwb{instruction}, and $!$ denotes the replication operator that can be derived in HOcore}. 
+% We do not expand every detail of the encoding here, for description at this level will be sufficient to present our view. \xxr{Readers may} refer to \cite{LPSS10a} for the finer details of the encoding.
+
+% %In the configuration, $p_i$ is one of the fresh names in the process $\encoding{(i, m_0, m_1)}{}{}$.  
+% As an example, suppose $I_i$ is $INC(r_0)$. %, $\encoding{i: I_i}{}{}$ is of the form $!p_i.E$. We omit the detail of $E$ here.
+% \xxr{Component $\overline{p_i}$ interacts with component $\encoding{i: I_i}{}{}$, which in turn interacts with $\encoding{r_0 = m_0}{}{}$ to increment $r_0$ by $1$, and then produces $\overline{p_{i+1}}$ as controlled by $E$. }
+% The resulting process would be:
+% \begin{equation}\label{e: encode2}
+% \hspace*{\fill}
+% \overline{p_{i+1}} ~\Big{|}~ \encoding{r_0 = m_0+1}{}{} ~\Big{|}~ \encoding{r_1 = m_1}{}{} ~\Big{|}~ \encoding{1: I_1}{}{}  ~\Big{|}~ \ldots  ~\Big{|}~ \encoding{n: I_n}{}{}
+% \hspace*{\fill}
+% \end{equation}
+% which is the encoding of the configuration $(i+1, m_0+1, m_1)$.
+% %Such an encoding is not so strong in the following two aspects:
+% \\\\
+% Now we make more comments about the encoding.
+% \begin{itemize}
+% %<<<<<<< HEAD
+% \item \emph{About compositionality}.
+% %As said, 
+% \xxr{The encoding does not provide compositionality explicitly}.
+% % =======
+% % \item \emph{About compositionality}.
+% % As said, that encoding is not compositional.
+% % >>>>>>> edf897b17eb3305f2f8537535bdf335a20f61cfc
+% By `compositional', we mean that the encoding maintains the structure of the term being encoded. In other words, one can compose a number of terms with certain operation (e.g., parallel composition), and the encoding of the resulting term can be decomposed into the encodings of the corresponding component terms. %The precise definition can be found in Definition \ref{gorla-like-cond} .
+% %In the situation for the encoding of a Minsky machine with HOcore, the encoding strategy does not allow such compositionality. That is, one cannot compose several encodings of Minsky machines to get the encoding of the composition of the encoded Minsky machines.
+% % \\
+
+% %What we are trying to say is that the encoding by Lanese et al. does not provide explicit compositionality.
+% \xxr{The point is that there is no precise definition of how two Minsky machines can be composed, as far as we are concerned. A possible way to compose two Minsky machines is to control one machine to deliver its result of computation to the other machine through one of its \zwb{register\xxr{s}}, like variable sharing in programming languages or tape sharing in interactive Turing machines. 
+% %This issue is, however, 
+% %<<<<<<< HEAD
+% %\zwb{But this is} not well discussed in \cite{LPSS10a}. Fairly speaking, this is probably due to the main purpose of that work, i.e., to establish Turing completeness. %This may be due to the goal that encoding, which is mainly to establish Turing completeness.
+% %=======
+% \zwb{\xxr{However,} this is} not well discussed in \cite{LPSS10a}. Fairly speaking, this is probably due to the main purpose of that work, i.e., to establish Turing completeness. %This may be due to the goal that encoding, which is mainly to establish Turing completeness.
+% %>>>>>>> 38fca032e1f4c5d44c682f45567e3860a9213062
+% Yet compositionality indeed plays an indispensable part in encodings, and most encoding criteria in the field set it as an elementary requirement \cite{Gor08a,Fu11a}. 
+% In contrast, our work does provide compositionality explicitly on a well-defined source model, i.e., the $\mathbb{C}$ calculus.
+% %In other words, if that work had precisely defined what it means by composing two Minsky machines, and then discussed compositionality on top of that definition, then it can surely provide a far more satisfactory encoding.
+% %Yet to be fair, this may be due to the goal that encoding, which is mainly to establish Turing completeness. So saying that the encoding in \cite{LPSS10a} is not compositional may be a little too harsh, though compositionality is indeed an indispensable part of encodings.
+% }
+% %The main reason is that Minsky machines do not really have a compositional mechanism at the first place, so they do not interact with each other by sending the result of one machine to another.
+
+
+
+% %\zwb{We construct an example to strengthen our point.}
+% \zwb{We \xxr{give} an example to \xxr{emphasize} our point.}
+%  \xxr{%To see an example, s
+%  Suppose Minsky machine $M$ has registers $r_0$, $r_1$ and labeled instructions $(1:I_1),\ldots,(n:I_n)$, and Minsky machine $M'$ has registers $r'_0$, $r'_1$ and labeled instructions $(1:I'_1),\ldots,(m:I'_m)$.
+% %\\
+% %\fbox{EXAMPLE HERE}
+% %\[M\DEF ; %compute f(x)=x+1
+% %M'\DEF %compute f(x)=x-1
+% %\]
+% Now one can have two processes $P$ and $P'$ respectively encoding the initial configurations of the Minsky machines $M$ and $M'$, as follows. %which are produced as follows.
+% }
+% \[
+% \hspace*{\fill}
+% P = \overline{p_1} ~\Big{|}~ \encoding{r_0 = 0}{}{} ~\Big{|}~ \encoding{r_1 = 0}{}{} ~\Big{|}~ \encoding{1: I_1}{}{}  ~\Big{|}~ \ldots  ~\Big{|}~ \encoding{n: I_n}{}{} %compute f(x)=x+1
+% \hspace*{\fill}
+% \]
+% \[
+% \hspace*{\fill}
+% P'= \overline{p'_1} ~\Big{|}~ \encoding{r'_0 = 0}{}{} ~\Big{|}~ \encoding{r'_1 = 0}{}{} ~\Big{|}~ \encoding{1: I'_1}{}{}  ~\Big{|}~ \ldots  ~\Big{|}~ \encoding{m: I'_m}{}{} %compute f(x)=x-1
+% \hspace*{\fill}
+% \]\\
+% \xxr{Without a formal definition of how $M$ and $M'$ {should} interact with each other to achieve composition, one cannot expect $P\para P'$ to interact accordingly, for example, by outputting the \xxr{result computed by $P$} to $P'$}.
+% %The problem is that , for there is no {formal} .
+% %\\
+% %<<<<<<< HEAD
+% %As a matter of fact, considering the intrinsic difference between computing models (like Minsky machine) and interaction models (like HOcore),  there is no obvious way of composing Minsky machines, as far as we know.
+% \xxr{If there is a well-defined method of composing two Minsky machines, e.g., by message-passing or register-sharing, then it would be possible to have a compositional encoding by tuning the encoding in \cite{LPSS10a}.
+% %This is however another research topic and needs another non-trivial round of work.
+% This can be a separate research topic. % which shall be worth perusing.
+% }
+
+% % =======
+% % As a matter of fact, considering the intrinsic difference between computing models (like Minsky machine) and interaction models (like HOcore), there is no obvious way of composing Minsky machines, as far as we know. We believe if there is one well-defined way to compose two Minsky machines, by message-passing for example, it would be possible to have a compositional encoding by modifying the encodings in \cite{LPSS10a}.
+% % %This is however another research topic and needs another non-trivial round of work.
+% % This is however an independent research topic which shall be worth perusing.
+% % >>>>>>> edf897b17eb3305f2f8537535bdf335a20f61cfc
+
+% %In this work, we address this issue through a different approach, i.e.,  using the $\mathbb{C}$-calculus to be explained shortly. 
+% \xxr{In this work, we address compositionality from the very beginning, by constructing the encoding on top of the $\mathbb{C}$ calculus in which how processes compose and interact is precisely defined through an operational semantics. }
+% As will be seen, our encoding is indeed compositional.
+
+% \xxr{For instance, in the $\mathbb{C}$ calculus the term $F^a_b(f(x))$ models a process that encapsulates the computable function $f(x)$; it receives input on name $a$ and outputs on $b$ the evaluation of $f$ under that input. Then in effect, the composition of $F^a_b(f(x))$ and $F^b_c(g(x))$, denoted by $F^a_b(f(x)) \para F^b_c(g(x))$, receives the input on name $a$ and outputs on $c$ the evaluation of $g(f(x))$ under that input. The encoding of this composed process is then quite natural (we override the notation $\enc{~}$ here), that is,
+% \begin{equation}\label{e: encode3}
+% \hspace*{\fill}	
+% \enc{F^a_b(f(x))} ~\Big{|}~ \enc{F^b_c(g(x))} %\nonumber
+% \hspace*{\fill}
+% \end{equation}
+% This encoding process maintains the structure of $F^a_b(f(x)) \para F^b_c(g(x))$,  and hence guarantees the compositionality.
+% }
+
+% % the process below encodes the composition of $F^a_b(f(x))$ and $F^b_c(g(x))$ (we override the encoding notation $\enc{~}$ here).  it  
+
+
+
+% % For example, suppose $P_1 \para P_2 $ is a $\mathbb{C}$ process composed with two components $P_1$ and $P_2$. We can encode the process to a $\Pi^d$ process (or a $\Pi^D$ process) $\enc{P_1} \para \enc{P_2}$, where $\enc{P_1}$ and $\enc{P_2}$ are the encoding of components $P_1$ and $P_2$ respectively.
+% % Roughly, in $\mathbb{C}$ calculus the term $F^a_b(f(x))$ models a process that encapsulates the computable function $f(x)$; it receives input on name $a$ and outputs on $b$ the evaluation of $f$ under the input. With this model, it is not hard to guarantee compositionality.
+% % 	% and interference resistance.
+% % 	For instance, the process below encodes the composition of $F^a_b(f(x))$ and $F^b_c(g(x))$ (we override the encoding notation $\enc{~}$ here). In effect, it receives the input on name $a$ and outputs on $c$ the evaluation of $g(f(\cdot))$ under that input.
+% % 	\begin{equation}\label{e: encode3}
+% % 	\hspace*{\fill}	
+% % 		\enc{F^a_b(f(x))} ~\Big{|}~ \enc{F^b_c(g(x))} %\nonumber
+% % 	\hspace*{\fill}
+% % 	\end{equation}
+% % %- compositional: $F^a_b(f(x)) \para F^b_c(g(x))$ whose encoding is $\enc{F^a_b(f(x))} \para \enc{F^b_c(g(x))}$
+% %- interference: $\enc{F^a_b(f(x))} \para \enc{F^b_c(g(x))}$ with all the computation inside $F^a_b(f(x))$ and $F^b_c(g(x))$ kept unseen.
+
+
+% % \xxr{
+% % From the example above, it can be seen that one cannot really compose the encodings of two (or more) Minsky machines to obtain a lager system.
+% % That is, it is not possible for several encodings of Minsky machines to work together (i.e., with internal communications) to achieve some more involved computation. Such a computation requires, for example, one Minsky machine to receive input from the output of another (although it is likely to put Minsky machines run in parallel independently, it defeats the purpose of composition, and moreover this still suffers from interference by the environmental).
+% % An important reason is that HOcore does not have the restriction operator and thus finds no way to conceal such internal communications from outside.
+% % Another reason, to be fair, is that Minsky machines do not admit an approach of composition (and interaction) from the very beginning, so their encodings can hardly be designed to be compositional.
+% % }
+
+% \item \emph{About \zwbck{\xxr{interference} resistance}}. %turbulence
+%   The encodings of Minsky machines are vulnerable to interference from the environment.
+%   Typically, in order to ensure full abstraction, the encoding of a machine is supposed to \xxr{hide the internal communications over auxiliary names used in the encoding from the environment}, {other than} those
+%   intended to be observed by the outside (e.g., the input and output of the machine).
+%   The crux is that HOcore does not have the restriction operator, and this makes the encodings of Minsky machines unable to implement the hiding mechanism as desired.
+%    From the viewpoint of interaction, when being put in a concurrent context, such encodings may suffer from
+%   interference through the public names used in the construction, \xxr{e.g., malicious processes in parallel may interfere by means of these public channels}.\\
+%   %originated from (perhaps malicious) processes in parallel. \\
+% To be more specific,
+% suppose a Minsky machine $M$ consists of two registers $r_0$, $r_1$ and a set of labeled instructions $(1:I_1),\ldots,(n,I_n)$. A configuration $(i,m_0,m_1)$ would be encoded as (\ref{e: encode1}). {Then the} %fresh 
+% name $p_i$ (and other names in the configuration as well) is exposed to outside environment.  If process $\encode{(i,m_0,m_1)}{}{}$ interacts with process $p_i$ as follows:
+% \begin{equation}
+% \hspace*{\fill}
+% \encode{(i,m_0,m_1)}{}{}  ~\Big{|}~ p_i \xrightarrow{} \encoding{r_0 = m_0}{}{} ~\Big{|}~ \encoding{r_1 = m_1}{}{} ~\Big{|}~ \encoding{1: I_1}{}{}  ~\Big{|}~ \ldots  ~\Big{|}~ \encoding{n: I_n}{}{}
+% \hspace*{\fill}\nonumber
+% \end{equation}
+%  $\encode{(i,m_0,m_1)}{}{}$ might lose the component $\overline{p_i}$ and {get} stuck. {It then fails}  to fulfill what it is designed for. %So the encoding is vulnerable to turbulence from the environment.
+% \\\\
+% We stress that from the viewpoint of concurrent systems, except for input and output, the computation should be kept internal or transparent to the environment, so as not to be tampered with. As shown in the example, the encodings of the Minsky machines in HOcore are not satisfactory to this point, because HOcore removes the restriction operator. % (this is related to another purpose of that work, i.e., decidability, but this is not relevant to the work here). 
+% \xxr{By contrast, \zwbck{interference resistance} can be realized in our work by properly using the restriction operator.
+% Continuing with the example in (\ref{e: encode3}), for a $\mathbb{C}$ process $F^a_b(f(x))$, the computation of $f$ is kept internal, and this is implemented by localizing all the new names introduced in its encoding $\enc{F^a_b(f(x))}$, so that the external environment cannot interfere with the internal computation. % (or interaction).
+% }
+% \end{itemize}
+
+% \sepp%\sepp
+
+% In this paper, we provide in the higher-order paradigm the interpretation of \zwb{the $\mathbb{C}$ calculus}. %Turing computability
+% \lh{Our encodings improve} on the available works described above.
+% We study two settings with different kinds of parameterization.
+%  We show that \lh{both} name-parameterization \lh{and} process-parameterization in \lh{\xxr{the higher-order setting} grant} us \xxr{fully abstract} \lh{encodings} of \zwb{the $\mathbb{C}$ calculus} \xxr{that are compositional and interference resistant}.
+%  \xxr{By ``fully abstract'', we mean that two $\mathbb{C}$ processes are equivalent if and only if their encodings are equivalent.}
+% % In particular, we translate the elementary interactive model $\mathbb{C}$ calculus
+% %into the higher-order pi-calculus with parameterization.
+%  We note that there is no hope that this kind of encoding can be realized in HOcore, because it is strictly less expressive than the higher-order process model with parameterization \cite{LPSS10}, and moreover is proven not to be interactively complete \cite{Fu11a}.
+% \sepp
+
+
+
+
+
+% %\xxr{For judicious readers not very familiar with the $\mathbb{C}$ calculus, we remark more about this model; % to help gain a better appreciation; 
+% %more details can be referred to \cite{Fu11a}.
+% \lh{In comparison to Turing-completeness, interactive
+% completeness addresses the least computation\xxr{al} and interactive \xxr{ability} that \xxr{a process} model should have.
+% Similar to Turing machine\xxr{s}, the $\mathbb{C}$ calculus \cite{Fu11a} is the least interactively complete model. 
+% %Here we put morecomments on the $\mathbb{C}$ calculus as it is the basis for our work.
+% }\lh{The definition of the $\mathbb{C}$ calculus is given in Section \ref{sec-CModel}. Here we only specify a few key points about this model to
+% help \xxr{build an intuition}.} 
+
+% \xxr{
+% The $\mathbb{C}$ calculus %\xxr{($\mathbb{C}$ for short)} 
+% was proposed by Fu as part of the model-independent theory of interaction \cite{Fu11a}.
+% An important viewpoint of this theory is that a reasonably useful process model should be able to encode the $\mathbb{C}$ calculus, thus is interactively complete. This is called the Axiom of Completeness.
+% In a sense, this axiom can be seen as a formalization of the Church-Turing Thesis in the domain of concurrency.}
+% %which has built-in computable functions and wrapped as a process model.
+% \xxr{Specifically, the $\mathbb{C}$ calculus is designed to encapsulate recursive functions (i.e., computable functions) for the ability of computation, and have channels for the ability of interaction.
+% The intent of such a design is to yield as little redundancy as possible in the $\mathbb{C}$ calculus, in order to be suitable for being a `least' model. This least model makes it possible for process models to \xxr{obtain} compositional and more robust interpretation of computability. % in the world of .
+% Models capable of encoding the $\mathbb{C}$ calculus are guaranteed these desirable properties.
+% There have been some significant results since the axiom was set forth \cite{Fu11a,XYL15}. For example, the well-known name-passing first-order pi-calculus by Milner et al. is interactively complete, whereas the basic higher-order pi-calculus $\Pi$ is not.
+% %In a word, %as an indispensable ingredient of Fu's model independent expressiveness hierarchy,  
+% %the $\mathbb{C}$ calculus acts as an atom at the bottom of the hierarchy of the model-independent expressiveness, supporting various tenable process models.
+% }
+% \sepp
+
+
+
+% The encodings of this work show the interactive completeness of $\Pi^d$ and $\Pi^D$. 
+% \xxr{We recall that calculi $\Pi^d$ and $\Pi^D$ extend the basic higher-order pi-calculus $\Pi$ with name-parameterization and process-parameterization respectively. 
+% }
+% We will give detailed proofs on the completeness and soundness of the encodings, compared with preliminary work in \cite{XYL15}.
+% The encoding of the $\mathbb{C}$ calculus into $\Pi^D$, also as an extension of the preliminary work \cite{XYL15}, are presented. This second encoding appears more surprising and interesting, as process-parameterization was once believed not to be interactively complete. That belief \xxr{stems} from the intuition that process-parameterization is not \xxr{as} expressive as name-parameterization \cite{XYL13}. 
+% %The result here negates the belief, and moreover solidifies the equal position of process-parameterization with regard to interactive completeness.
+% \xxr{The result here goes against that belief with regard to interactive completeness, and moreover solidifies the equal position of process-parameterization in that setting.
+% }
+
+% In addition to providing Turing computability in a compositional way,
+%  the encodings also provide some basic insight into the programming capability of name and process parameterization in the higher-order paradigm, \xxr{as well as the accompanying design patterns}. 
+%  %\lh{ and thus could also be beneficial to accompanying pattern designs.}
+%  %(thus also some accompanying design patterns).
+
+
+% \subsubsection*{Contribution}
+
+% In summary, the contribution of this paper is twofold.
+% \begin{itemize}
+% \item
+% With detailed proofs, we demonstrate the interactive completeness of the higher-order pi-calculus extended by name-parameterization. We prove the completeness and soundness (i.e., full abstraction) of the encoding from the $\mathbb{C}$ calculus to $\Pi^d$. %, that is to say, 
+% \xxr{That is, two $\mathbb{C}$ processes are equivalent if and only if their encodings are equivalent. }
+% %The equivalences on both sides are standard weak bisimulations in their own domain respectively.
+% The equivalences \lh{used in each model} are the standard weak \xxr{bisimilarities}. %in their own domain respectively.
+
+
+% A related result \lh{which could be} of independent interest is that in the $\mathbb{C}$ calculus, \xxr{the} weak bisimilarity collapses onto \xxr{the} structural congruence.
+% \lh{As a result, \xxr{the} standard weak bisimilarity coincides with \xxr{the} branching bisimilarity.}
+% %Consequently, the standard weak bisimilarity coincides with the branching bisimilarity. % \cite{GW89}.
+
+% \item
+% We show that the higher-order pi-calculus extended by process-parameterization is also interactively complete, by a translation from the $\mathbb{C}$ calculus to $\Pi^D$. The encoding is also shown to be fully abstract. %the encoding of $\Pi^d$, and all of the properties remains.
+% %<<<<<<< HEAD
+% The core of the encoding is essentially different from that of $\Pi^d$, 
+% %, e.g., 
+% \lh{\xxr{ mainly in the encoding of the natural numbers}}. % are drastically different. In spite of this, 
+% %\lh{However,} 
+% \xxr{In spite of this}, the proof of full abstraction is almost the same, due to the similar strategy of encoding recursive functions once the natural numbers are encoded correctly.
+% %=======
+% %The core of the encoding is essentially different from that in $\Pi^d$, e.g., the encoding of natural numbers \xxr{is}  drastically different. In spite of this, the proof of full abstraction is almost the same, due to the similar strategy of encoding recursive functions once the natural numbers are encoded correctly.
+% %>>>>>>> 38fca032e1f4c5d44c682f45567e3860a9213062
+% \end{itemize}
+% \sepp
+
+% %\subsubsection*{Organization}
+% The rest of the paper is organized as follows. Section \ref{s:definition} defines the relevant calculi. Section \ref{s:name} shows the interactive completeness of $\Pi^d$. Section \ref{s:process} proves the same result for $\Pi^D$. Section \ref{s:conclusion} concludes the paper with more discussion and some future work.
+
